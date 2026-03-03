@@ -1,0 +1,14 @@
+{
+  "item.mc-mod-test.ruby": "Ruby",
+  "block.mc-mod-test.ruby_block": "Ruby Block",
+  "block.mc-mod-test.ruby_ore": "Ruby Ore",
+  "item.mc-mod-test.ruby_sword": "Ruby Sword",
+  "item.mc-mod-test.ruby_pickaxe": "Ruby Pickaxe",
+  "item.mc-mod-test.ruby_axe": "Ruby Axe",
+  "item.mc-mod-test.ruby_shovel": "Ruby Shovel",
+  "item.mc-mod-test.ruby_hoe": "Ruby Hoe",
+  "item.mc-mod-test.ruby_helmet": "Ruby Helmet",
+  "item.mc-mod-test.ruby_chestplate": "Ruby Chestplate",
+  "item.mc-mod-test.ruby_leggings": "Ruby Leggings",
+  "item.mc-mod-test.ruby_boots": "Ruby Boots"
+}

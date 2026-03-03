@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shaped", "category": "equipment",
+  "pattern": [ "RRR", "R R" ],
+  "key": { "R": "mc-mod-test:ruby" },
+  "result": { "id": "mc-mod-test:ruby_helmet" }
+}

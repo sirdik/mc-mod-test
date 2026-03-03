@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "mc-mod-test:ruby_block"
+  ],
+  "result": {
+    "id": "mc-mod-test:ruby",
+    "count": 9
+  }
+}

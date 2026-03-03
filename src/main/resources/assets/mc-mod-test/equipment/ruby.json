@@ -1,0 +1,10 @@
+{
+  "layers": {
+    "humanoid": [
+      { "texture": "mc-mod-test:ruby" }
+    ],
+    "humanoid_leggings": [
+      { "texture": "mc-mod-test:ruby" }
+    ]
+  }
+}

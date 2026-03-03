@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "RRR",
+    "RRR",
+    "RRR"
+  ],
+  "key": {
+    "R": "mc-mod-test:ruby"
+  },
+  "result": {
+    "id": "mc-mod-test:ruby_block"
+  }
+}
